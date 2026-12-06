@@ -1,0 +1,14 @@
+[tools]
+rust = "nightly"
+
+[tasks.test]
+description = "Run all graphics engine tests"
+run = "cargo test"
+
+[tasks.preview]
+description = "Render a sample desktop to cider.ppm"
+run = "cargo run -q"
+
+[tasks.all]
+description = "Test and render the preview"
+run = "cargo test && cargo run -q"
