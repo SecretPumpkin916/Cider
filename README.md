@@ -3,7 +3,9 @@
 **The graphical presentation layer for the Malus family.**
 
 Malus is the kernel. Maluk is the system layer. Cider is what you see —
-the framebuffer engine and desktop manager.
+the framebuffer engine and desktop manager — a **library**, not an app.
+Applications like [Vintner](https://github.com/SecretPumpkin916/Vintner) build
+the actual desktop on top of it.
 
 ```
   Cider    framebuffer · windows · desktop      ← this repo
@@ -27,7 +29,7 @@ will sidestep the plane mechanics entirely.
 ```sh
 mise trust
 mise run test       # 8 engine tests
-mise run preview    # renders cider.ppm (320x200 desktop)
+mise run preview    # renders cider.ppm via examples/preview.rs
 ```
 
 Open `cider.ppm` directly, or convert it:
@@ -42,7 +44,7 @@ python3 -c "from PIL import Image; Image.open('cider.ppm').save('cider.png')"
 | :--- | :--- |
 | `src/gfx_core.rs` | Canvas primitives + window manager (host-testable) |
 | `src/vga13.rs` | VGA mode 13h backend (x86_64 only, experimental) |
-| `src/main.rs` | Host preview: writes a PPM of a sample desktop |
+| `examples/preview.rs` | Host preview: writes a PPM of a sample desktop |
 
 ## License
 

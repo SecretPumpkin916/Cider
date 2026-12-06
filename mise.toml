@@ -7,7 +7,7 @@ run = "cargo test"
 
 [tasks.preview]
 description = "Render a sample desktop to cider.ppm"
-run = "cargo run -q"
+run = "cargo run -q --example preview"
 
 [tasks.all]
 description = "Test and render the preview"
