@@ -10,3 +10,4 @@
 
 pub mod gfx_core;
 pub mod vga13;
+pub mod lfb;
