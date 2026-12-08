@@ -1,5 +1,9 @@
 # Cider
 
+<p align="center">
+  <img src="assets/cider.png" alt="Cider mascot" width="320">
+</p>
+
 **The graphical presentation layer for the Malus family.**
 
 Malus is the kernel. Maluk is the system layer. Cider is what you see —
